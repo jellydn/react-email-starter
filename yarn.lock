@@ -748,10 +748,10 @@ prompts@2.4.2:
     kleur "^3.0.3"
     sisteransi "^1.0.5"
 
-react-email@6.11.20:
-  version "6.11.20"
-  resolved "https://registry.yarnpkg.com/react-email/-/react-email-6.11.20.tgz#5f05363f17070cb9ae53c298c6abef59e53581db"
-  integrity sha512-gt9yTBAl8eiygodJc0l3yjiSr9fNQq+fISwX5rLcJH5CwDUoVC9kN8Ow3aTt25fUZEgmEmaA+qBikoW4FhY++Q==
+react-email@6.11.21:
+  version "6.11.21"
+  resolved "https://registry.yarnpkg.com/react-email/-/react-email-6.11.21.tgz#2b6ab177bcc3265b4cac1b4fef79dc0b3ce6fdf2"
+  integrity sha512-QtBVpSK8HG/vj5oOYpufHGHvO5MEFaarYKxzPWVnaATm/5EzhooeWknWkeW7neyDCdPINilfnNY2VEje+CJO7A==
   dependencies:
     "@babel/parser" "7.29.2"
     "@babel/traverse" "7.29.0"
